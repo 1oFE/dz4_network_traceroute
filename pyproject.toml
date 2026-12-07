@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceroute"
+version = "0.1.0"
+description = "TCP/UDP/ICMP traceroute utility with AS number lookup"
+requires-python = ">=3.10"
+dependencies = [
+    "scapy",
+]
+
+[project.scripts]
+traceroute = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
