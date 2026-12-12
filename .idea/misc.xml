@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectRootManager" version="2" project-jdk-name="~/PycharmProjects/dz4_network_traceroute1/.venv" project-jdk-type="Python SDK" />
+  <component name="Black">
+    <option name="sdkName" value="uv (dz4_network_traceroute)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="uv (dz4_network_traceroute)" project-jdk-type="Python SDK" />
 </project>
